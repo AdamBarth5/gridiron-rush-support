@@ -36,7 +36,7 @@
       <div class="banner-text">
         <h1>Privacy Policy</h1>
         <p class="lead">Gridiron Rush: Idle Football</p>
-        <p class="muted">Effective November 16, 2026</p>
+        <p class="muted">Effective December 1, 2026</p>
       </div>
     </div>
   </section>
@@ -71,9 +71,12 @@
         (for example, which game you reached and whether you won) so we can balance the game. Never your name.</li>
       <li>Ads are <b>non-personalized</b>, and the game <b>never asks to track you</b> (no App Tracking Transparency
         prompt, no advertising identifier).</li>
-      <li>We use three service providers: <b>Google AdMob</b> for ads, <b>Google Analytics for Firebase</b> for
-        gameplay statistics and <b>RevenueCat</b> for purchases and reward verification. They receive limited
-        technical data, described below.</li>
+      <li>From version 1.0.5 you can send us a <b>suggestion</b> from Settings. It’s stored with the app version, the
+        game you’ve reached, your iOS version and language, never with your name or any account or device ID.</li>
+      <li>We use four service providers: <b>Google AdMob</b> for ads, <b>Google Analytics for Firebase</b> for
+        gameplay statistics, <b>RevenueCat</b> for purchases and reward verification, and <b>Google Cloud
+        Firestore</b> to store suggestions you choose to send. They receive limited technical data, described
+        below.</li>
       <li>We don’t sell your personal information.</li>
     </ul>
   </section>
@@ -143,6 +146,21 @@
     </ul>
     <p>Learn more: <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</p>
 
+    <h3>Google Cloud Firestore (suggestions)</h3>
+    <p>From version 1.0.5 you can send us a suggestion from <b>Settings &rsaquo; Suggestions</b>. Only what you
+      choose to send is stored, in our Cloud Firestore database run by Google:</p>
+    <ul>
+      <li>the text you write and the topic you pick;</li>
+      <li>the app version and build, the highest game you’ve reached, your iOS version and your device’s language;</li>
+      <li>the time it was sent.</li>
+    </ul>
+    <p>A suggestion doesn’t include your name, player name, email, Game Center details, Apple ID or any device or
+      advertising identifier, and it isn’t connected to your gameplay statistics or purchase records. Google receives
+      your IP address to deliver the request, but it isn’t saved with your suggestion. Suggestions can only be added
+      from the App; nobody can read them except us. Please don’t include personal information in a suggestion.
+      Learn more: <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
     <h3>Apple</h3>
     <p>Payments, refunds and App Store downloads are handled by Apple under
       <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>. We never receive your payment card
@@ -174,6 +192,7 @@
       <li>To process, deliver, restore and verify in-app purchases, including Remove Ads.</li>
       <li>To keep the App secure, prevent fraud and abuse, and fix problems.</li>
       <li>To answer your support and privacy requests.</li>
+      <li>To read the suggestions you send and use them to improve the game.</li>
       <li>To comply with legal obligations.</li>
     </ul>
     <p>We don’t use your information for personalized advertising, we don’t build profiles about you, and we don’t
@@ -186,8 +205,8 @@
       <li><b>Contract:</b> processing purchases and delivering what you bought.</li>
       <li><b>Consent:</b> storing or accessing information on your device for advertising, where consent is required.
         You can withdraw it at any time in Settings → Privacy options.</li>
-      <li><b>Legitimate interests:</b> keeping the App secure, preventing fraud, measuring and fixing ad delivery, and
-        answering support requests.</li>
+      <li><b>Legitimate interests:</b> keeping the App secure, preventing fraud, measuring and fixing ad delivery,
+        answering support requests, and reading the suggestions you choose to send.</li>
       <li><b>Legal obligation:</b> keeping transaction records required by law.</li>
     </ul>
   </section>
@@ -209,6 +228,7 @@
       <li><b>Advertising data</b> (Google): according to Google’s retention policies.</li>
       <li><b>Gameplay statistics</b> (Google Analytics for Firebase): event-level data for up to 14 months; after
         that only aggregated reports remain.</li>
+      <li><b>Suggestions</b> (Google Cloud Firestore): until we’ve read and acted on them, and no longer than 2 years.</li>
       <li><b>Support requests:</b> as long as needed to resolve them. Public GitHub issues stay until deleted.</li>
     </ul>
   </section>
@@ -219,6 +239,8 @@
       <li><b>Ad consent:</b> change or withdraw it any time in the App (Settings → Privacy options), where available.</li>
       <li><b>Notifications:</b> turn them off in iPhone Settings → Notifications → Gridiron Rush.</li>
       <li><b>Delete your game data:</b> delete the App. There’s no server copy of your progress.</li>
+      <li><b>Suggestions:</b> they aren’t linked to you, so to find one we need roughly when you sent it and what it
+        said. <a href="#contact">Contact us</a> and we’ll delete it.</li>
       <li><b>Access, correction, deletion, portability, objection or restriction:</b> depending on where you live
         (for example under the GDPR, UK GDPR or California law), you may have these rights over data held about you.
         Because the App doesn’t collect your name or email, we may need the anonymous app user ID to find your
