@@ -7,8 +7,6 @@
 /* Hallmark · dropped the three-screenshot row on the support page · the same screens now carry the game site at full size */
 /* Hallmark · reworded the support FAQ answers to one or two sentences each and updated the ad and purchase facts for 1.0.3 · the owner asked for short, current answers */
 /* Hallmark · finish-review: subagent · 8 findings · 8 resolved (hero review folded in) · gap: pink and turf carried by the art more than the page */
-@import url("./tokens.css");
-@import url("./base.css");
 
 /* ---------- page ---------- */
 body { line-height: 1.6; }
@@ -44,8 +42,8 @@ strong, b { font-weight: 800; }
 /* ---------- controls ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: var(--space-xs);
-  min-height: 48px; padding: var(--space-sm) var(--space-lg); white-space: nowrap;
-  font-family: var(--font-body); font-weight: 800; font-size: var(--text-md); line-height: 1; text-decoration: none;
+  min-height: 48px; padding: var(--space-sm) var(--space-lg); text-align: center;
+  font-family: var(--font-body); font-weight: 800; font-size: var(--text-md); line-height: 1.2; text-decoration: none;
   color: var(--color-accent-ink); background: var(--color-accent);
   border: var(--rule-bar) solid var(--color-accent); border-radius: var(--radius-control);
   box-shadow: var(--shadow-press); cursor: pointer;
@@ -154,7 +152,7 @@ strong, b { font-weight: 800; }
 .faq-group details:first-of-type { border-top: var(--rule-hair) solid var(--color-rule); }
 .faq-group summary { display: flex; justify-content: space-between; align-items: center; gap: var(--space-md); min-height: 56px; padding-block: var(--space-sm); cursor: pointer; list-style: none; font-weight: 800; font-size: var(--text-lg); border-radius: var(--space-2xs); }
 .faq-group summary::-webkit-details-marker { display: none; }
-.faq-group summary::after { content: "+"; flex-shrink: 0; font-family: var(--font-display); font-size: 1.75rem; line-height: 1; color: var(--color-accent); transition: transform var(--dur-short) var(--ease-out); }
+.faq-group summary::after { content: "+"; content: "+" / ""; flex-shrink: 0; font-family: var(--font-display); font-size: 1.75rem; line-height: 1; color: var(--color-accent); transition: transform var(--dur-short) var(--ease-out); }
 .faq-group details[open] summary::after { transform: rotate(45deg); }
 .faq-group summary:hover { color: var(--color-accent); }
 .faq-group summary:active { color: var(--color-accent-deep); }
@@ -163,7 +161,7 @@ strong, b { font-weight: 800; }
 
 /* ---------- support: gear odds table ---------- */
 .odds-band { background: var(--color-paper-2); color: var(--color-ink); }
-.tablewrap { overflow-x: auto; }
+.tablewrap { position: relative; overflow-x: auto; border-radius: var(--space-2xs); }
 .odds { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
 .odds th, .odds td { text-align: left; padding: var(--space-md) var(--space-sm); border-bottom: var(--rule-hair) solid var(--color-rule); vertical-align: middle; }
 .odds thead th { font-size: var(--text-sm); font-weight: 800; color: var(--color-muted); white-space: nowrap; }
@@ -214,8 +212,6 @@ strong, b { font-weight: 800; }
   .faq-head, .faq-groups, .toc, .doc-body, .contact-grid > div, .footer-mark { grid-column: 1 / -1; }
   .hero-shots { width: min(100%, 520px); }
   .faq-head, .toc { position: static; }
-  .toc { order: 2; }
-  .doc-body { order: 1; }
   .footer-col { grid-column: span 4; }
 }
 @media (max-width: 40rem) {
@@ -235,3 +231,4 @@ strong, b { font-weight: 800; }
   .odds td { font-size: var(--text-lg); }
 }
 @media (max-width: 24rem) { .wordmark img { display: none; } .footer-col { grid-column: span 6; } }
+@media (max-height: 44em) { .toc { position: static; } }
